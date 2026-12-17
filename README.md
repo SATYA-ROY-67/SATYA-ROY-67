@@ -45,6 +45,7 @@ I build full-stack web apps, mostly in **healthcare and emergency response**, an
 |---|---|---|
 | [**MediRoute AI**](https://github.com/SATYA-ROY-67/MediRoute-AI) · [Live](https://vital-assist-nexus.lovable.app) | Emergency healthcare platform linking patients, hospitals, ambulances and blood banks, with **Dijkstra-based** hospital routing and AI triage | React, TypeScript, Supabase, Leaflet |
 | [**EduGenie AI**](https://github.com/SATYA-ROY-67/EduGenie-AI) | AI study assistant with chat, notes, quizzes and personalised study plans | React, TypeScript, Tailwind, Supabase |
+| [**Stroke Prediction ML**](https://github.com/SATYA-ROY-67/Stroke-Prediction-ML) | Predicts stroke risk on a 5,109-patient, highly imbalanced dataset; SMOTE lifted recall from 2% to **80%** across 4 compared models | Python, scikit-learn, XGBoost |
 | [**IPC Debugger**](https://github.com/SATYA-ROY-67/IPC-Debugger) | Operating Systems project that visualises pipes, sockets, message queues, shared memory and signals | JavaScript, Node.js, Express |
 | [**Crime Analysis Dashboard**](https://github.com/SATYA-ROY-67/Crime-Analysis-Dashboard) | Power BI dashboard over 12,000+ Indian crime records | Power BI |
 | [**Crime Analysis India**](https://github.com/SATYA-ROY-67/Crime-Analysis-India) | District-wise crime analysis in Python | Python |
